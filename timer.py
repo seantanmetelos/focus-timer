@@ -133,7 +133,7 @@ def render(state, paused, remaining, total_secs, sessions_done, log):
     print(f'  {DM}Today: {n_sessions} sessions · {total_min} min focused{RS}\n')
 
     # Mode badge
-    badge = f'{label}  ·  {"PAUSED" if paused else ""}' if paused else label
+    badge = f'{label}  ·  PAUSED' if paused else label
     print(f'  {color}{BD}◉  {badge}{RS}')
 
     # Session counter
